@@ -16,7 +16,7 @@ fi
 
 su www -c bash << "EOF"
 # Grab ScienceData CA cert
-curl -o ~/sciencedata.pem https://sciencedata.dk/my_ca_cert.pem
+curl -L -o ~/sciencedata.pem https://sciencedata.dk/my_ca_cert.pem
 # Grab ScienceData signature icon
 curl -o ~/sciencedata_signature.png https://sciencedata.dk/themes/deic_theme_oc7/core/img/sciencedata_signature.png
 # Configure nss
